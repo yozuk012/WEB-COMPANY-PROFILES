@@ -1,6 +1,7 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# NBE Global Company Profile
+
+> **STATUS: DEMO**
 
 First, run the development server:
 
@@ -13,13 +14,72 @@ pnpm dev
 # or
 bun dev
 ```
+## Status Proyek
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Proyek ini masih berupa **demo** dan sedang dalam tahap pengembangan. Beberapa bagian mungkin masih menggunakan data contoh dan belum siap digunakan sebagai website produksi.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
+Pengembangan proyek ini dapat dilanjutkan kembali pada waktu yang akan datang ketika diperlukan. Fitur, konten, integrasi, dan detail visual masih dapat berubah selama proses pengembangan.
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Fitur Demo
 
+- Landing page company profile yang responsif
+- Dukungan bahasa Inggris dan Indonesia pada konten utama
+- Section produk dan metrik perusahaan
+- Informasi quality assurance dan proses ekspor
+- Estimator sederhana untuk kebutuhan produk
+- Form request for quotation (RFQ)
+- Animasi reveal saat section masuk ke viewport
+
+## Teknologi
+
+- [Next.js](https://nextjs.org/) 16
+- React 19
+- Tailwind CSS 4
+- React Icons
+
+## Menjalankan Secara Lokal
+
+Pastikan Node.js sudah terpasang, lalu jalankan:
+
+```bash
+npm install
+npm run dev
+```
+
+Buka [http://localhost:3000](http://localhost:3000) di browser.
+
+## Perintah Tersedia
+
+```bash
+npm run dev      # Menjalankan development server
+npm run lint     # Memeriksa masalah linting
+npm run build    # Membuat build production
+npm run start    # Menjalankan build production
+```
+
+## Struktur Utama
+
+```text
+src/
+	app/                 # Entry page, layout, dan global styles
+	components/home/     # Komponen setiap section landing page
+	lib/                 # Utilitas dan konfigurasi i18n
+public/                # Asset statis
+```
+
+## Catatan Pengembangan Lanjutan
+
+Beberapa pekerjaan yang dapat dilakukan pada tahap berikutnya:
+
+- Mengganti data demo dengan konten final perusahaan
+- Menghubungkan form RFQ dengan backend atau layanan email
+- Menambahkan validasi form dan notifikasi pengiriman
+- Menambahkan asset produk dan dokumentasi ekspor yang sebenarnya
+- Melakukan pengujian lint, build, dan responsivitas secara menyeluruh
+
+## Disclaimer
+
+Proyek ini dibuat sebagai demo/prototipe untuk kebutuhan eksplorasi desain dan pengembangan. Jangan menggunakan data, form, atau informasi pada proyek ini sebagai representasi final tanpa verifikasi dan persetujuan lebih lanjut.
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

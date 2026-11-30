@@ -1,0 +1,31 @@
+company-profile
+├── public
+├── src
+│   ├── app
+│   │   ├── favicon.ico
+│   │   ├── globals.css
+│   │   ├── layout.js
+│   │   └── page.js
+│   ├── components
+│   │   └── home
+│   │       ├── Estimator.jsx
+│   │       ├── ExportProcess.jsx
+│   │       ├── Footer.jsx
+│   │       ├── Header.jsx
+│   │       ├── Hero.jsx
+│   │       ├── Metrics.jsx
+│   │       ├── Products.jsx
+│   │       ├── Quality.jsx
+│   │       └── RfqForm.jsx
+│   ├── hooks
+│   └── lib
+│       └── i18n.js
+├── .gitignore
+├── eslint.config.mjs
+├── jsconfig.json
+├── next.config.mjs
+├── package-lock.json
+├── package.json
+├── postcss.config.mjs
+├── README.md
+└── tree.txt
